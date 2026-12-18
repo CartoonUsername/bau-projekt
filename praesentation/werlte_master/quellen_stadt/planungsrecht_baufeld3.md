@@ -42,3 +42,26 @@ Dagegen/offen: Seite 13 fehlt; Baufeldnummern stehen in den heruntergeladenen Un
 - **ABGELEITET (Vektorplan 1:1000, Maßstabsabgriff, nicht vermessen):** Baufenster MI 3 ≈ 27,7 × 15,9 m, Fläche ≈ 439 m² (Polygon aus der PDF-Geometrie; Kanten gegen Nord leicht gedreht).
 - **GESCHÄTZT (aus der Planabbildung gemessen, ±3 %):** Flurstück 59/1 ≈ 42,3 × 22,7 m ≈ 960 m², leicht trapezförmig.
 - **Nicht ableitbar:** amtliche Flurstücksgrenzen, exakte Eckkoordinaten, Höhe der Fahrbahn. → **Anforderung:** amtlicher Lageplan/Vermessung (Plan nennt ÖbVI Dipl.-Ing. Jörg Jüngerink, Az. 22-7003, Liegenschaftskarte Stand 08.06.2022) und Fahrbahnhöhe vom Bauamt.
+
+## Nachtrag Dezember 2026: BP 123 Abschrift und 1. Änderung (Entwurf, Stand 25.09.2026)
+
+Quelle: E-Mail der Stadt Werte (Fachbereich Planen, Bauen, Wohnen) mit Anlagen; der Stadtrat entscheidet im Dezember über die 1. Änderung, sie ist NOCH NICHT rechtskräftig.
+
+Vergleich (aus der Planzeichnung abgelesen, nicht vermessen, Maßstab 1:1000 über Maßstabsleiste):
+
+| | BP 123 rechtskräftig (MI 3, Flurstück 59/1) | 1. Änderung Entwurf |
+|---|---|---|
+| Vollgeschosse | II–III | II zwingend |
+| GRZ | 0,6 | 0,6 |
+| Traufhöhe TH | 9,80 m | 6,50 m |
+| Gebäudehöhe H | 15,00 m | 12,00 m |
+| Bauweise | o | o |
+| Sockelhöhe SH | 0,30 m | 0,30 m |
+| Dach | Hauptdach ≥ 38°, Flachdach nur Verbindungsbauten, Wintergärten und untergeordnete Teile bis 70 m² | unverändert |
+| Baufenster | ca. 28 × 16 m (ca. 440 m²), 3 m Abstand N/O/S, 10 m West | ANNAHME: deutlich größer, ca. 52 × 21 m (ca. 1.100 m²) inkl. des weißen Bereichs links von der 20-m-Fläche; Zuordnung unklar, bei der Stadt bestätigen lassen |
+| Parkplatz | – | öffentliche Parkfläche (P) nördlich angrenzend |
+
+Folgen für das Projekt (zu klären, keine Aussage zur Zulässigkeit):
+- Traufhöhe 6,50 m und H 12,00 m bei zwingend II Vollgeschossen: das Holz-Staffelgeschoss (3. Geschoss) und ein Flachdach passen so nicht ohne Abstimmung; Dachform ist ein Abstimmungspunkt.
+- Ein größeres Baufenster würde die Baugrenzen-Befreiung (540 m² Grundfläche) entbehrlich machen.
+- Maße der Planzeichnung unbedingt bei der Stadt (Frau Jansen, Fachbereich Planen, Bauen, Wohnen) bestätigen lassen.
