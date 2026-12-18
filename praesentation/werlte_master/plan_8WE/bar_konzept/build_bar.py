@@ -27,7 +27,7 @@ sl=page_b("Das Vorhaben","Ein Bar-Restaurant für den ganzen Tag am neuen Marktp
 cols=[("Tagsüber","Frühstück, Mittagstisch und Kaffee am Marktplatz. Regional, frisch und schnell für Beschäftigte aus Rathaus und Umgebung."),("Abends","Restaurant mit moderner, regionaler Küche. Gemütlich, mit Bankettbänken, Kerzenlicht und offener Bar."),("Bar und Feiern","Cocktails, Wein und Bier an der Theke. Séparée mit 20 Plätzen für Geburtstage, Firmen- und Vereinsfeiern.")]
 for i,(a,b) in enumerate(cols):
     x=0.7+i*4.1; rect(sl,x,1.95,3.8,0.06,GOLD); tx(sl,x,2.15,3.7,0.4,a,size=18,color=GREEN,font=HF); tx(sl,x,2.7,3.7,1.6,b,size=14)
-kpi(sl,0.7,4.6,2.8,"ca. 460 m²","Gastro im ganzen Erdgeschoss"); kpi(sl,3.7,4.6,2.8,"ca. 150","Plätze innen (130 Gastraum, 20 Séparée)",TERRA); kpi(sl,6.9,4.6,2.8,"bis 40","Plätze im Winterbereich und auf der Terrasse",GREEN); kpi(sl,9.9,4.6,2.7,"10","Barhocker an der Theke",GREY)
+kpi(sl,0.7,4.6,2.8,"ca. 420 m²","Nutzfläche Gastro netto (461 m² brutto)"); kpi(sl,3.7,4.6,2.8,"ca. 150","Plätze innen (130 Gastraum, 20 Séparée)",TERRA); kpi(sl,6.9,4.6,2.8,"bis 40","Plätze im Winterbereich und auf der Terrasse",GREEN); kpi(sl,9.9,4.6,2.7,"10","Barhocker an der Theke",GREY)
 tx(sl,0.7,6.0,11.9,0.5,"Arbeitstitel: Bar-Restaurant am Marktplatz. Ein Name und eine Marke sind noch offen.",size=12,color=GREY)
 # 3 Zielgruppen
 sl=page_b("Das Vorhaben","Für wen: Beschäftigte, Familien, Vereine und Besucher aus dem Hümmling","Lage: am neuen Marktplatz neben dem Rathaus, mit der neuen Mitte ab Ende 2028 fertig. Die Terrasse zum Platz und die verglaste Fassade machen die Gastro sichtbar.")
@@ -38,24 +38,25 @@ table(sl,0.7,1.95,7.4,[["Zeit","Angebot","Stimmung"],["10:00–14:00 (Sa, So)","
 img(sl,IM+"terrasse_tag.jpg",8.4,1.95,4.23,3.5); tx(sl,8.4,5.5,4.2,0.3,"Terrasse am Marktplatz tagsüber (Visualisierung)",size=10,color=GREY)
 tx(sl,0.7,6.2,7.4,0.4,"Öffnungszeiten sind ein Vorschlag und werden mit dem Betreiber festgelegt.",size=11,color=GREY)
 # 6 Raumkonzept
-sl=page_b("Raumkonzept","Erdgeschoss: Gastraum, Lounge, Bar, Séparée und Winterbereich","Schematische Skizze, kein Bauplan, Norden (Platzseite) oben. Maße und Lage des Winterbereichs sind eine ANNAHME und werden mit der Stadt abgestimmt. Treppenhaus und Aufzug (Wohnen) sind von der Gastro getrennt.")
+sl=page_b("Raumkonzept","Erdgeschoss: Gastraum, Lounge, Bar, Séparée und Winterbereich","Schematisch, kein Bauplan, Norden (Platzseite) oben. Flächen netto nach Wandabzug, alle Maße ANNAHME. Treppenhaus und Aufzug (Wohnen) sind von der Gastro getrennt.")
 PX,PY,SC=0.7,1.95,0.255
 def R(x0,y0,x1,y1): return (PX+(x0+10)*SC,PY+y0*SC,(x1-x0)*SC,(y1-y0)*SC)
 def zone(x0,y0,x1,y1,col,lines_,fc=INK,size=15,line=WHITE):
     X,Y,W,H=R(x0,y0,x1,y1); rect(sl,X,Y,W,H,col,line); tx(sl,X,Y,W,H,lines_,size=size,color=fc,align=PP_ALIGN.CENTER,anchor=MSO_ANCHOR.MIDDLE,space=0)
 zone(-10,0,-6,18,"E4EAD8",["Baumreihe","Gehweg"],size=11,line="E4EAD8")
-zone(-6,3.5,0,14.5,"CFE3EA",["Winterbereich","ca. 6 × 11 m","ca. 66 m²","bis 40 Plätze"],size=13,line="5B8EA3")
+zone(-6,3.5,0,14.5,"CFE3EA",["Winterbereich","ca. 6 × 11 m","netto ca. 63 m²","bis 40 Plätze"],size=13,line="5B8EA3")
 zone(0,0,4.4,18,"BFC5C2",["Treppe","Aufzug","(Wohnen)"],size=11)
-zone(4.4,0,22,15.9,"E7D9A8",["Gastraum","ca. 280 m²","ca. 80 Plätze"],size=20)
-zone(22,0,30,4.4,"D9A79A",["Lounge","14 Plätze"])
-zone(22,4.4,30,8.1,"7A5A3A",["Bar","10 Hocker"],fc=WHITE)
-zone(22,8.1,30,12.35,"CDB28F",["Séparée","20 Plätze"])
-zone(22,12.35,30,18,"EFE6C8",["Küche","Lager"],size=14)
-zone(4.4,15.9,22,18,"EFE6C8",["WC · Garderobe · Lager"],size=12)
+zone(4.4,0,22,15.9,"E7D9A8",["Gastraum","netto ca. 267 m²","ca. 80 Plätze"],size=20)
+zone(22,0,30,4.4,"D9A79A",["Lounge","netto ca. 29 m²","14 Plätze"])
+zone(22,4.4,30,8.1,"7A5A3A",["Bar","netto ca. 27 m²","10 Hocker"],fc=WHITE)
+zone(22,8.1,30,12.35,"CDB28F",["Séparée","netto ca. 31 m²","20 Plätze"])
+zone(22,12.35,30,18,"EFE6C8",["Küche, Lager","netto ca. 38 m²"],size=13)
+zone(4.4,15.9,22,18,"EFE6C8",["WC · Garderobe · Lager · netto ca. 27 m²"],size=12)
 tx(sl,PX,PY-0.32,4.0,0.3,"Marktstraße (West)",size=11,color=GREY)
 # 6b Flächen
-sl=page_b("Raumkonzept","Flächen und Plätze im Erdgeschoss","Flächen sind Annahmen aus der Vorplanung (abgegriffen, nicht vermessen) und werden mit dem Architekten festgelegt.")
-table(sl,0.7,1.95,11.93,[["Zone","Fläche","Plätze"],["Gastraum mit Tischen","ca. 280 m²","ca. 80"],["Lounge in der Ecke","ca. 35 m²","14"],["Fenstertische (2er)","im Gastraum","16"],["Bar und Backbar","ca. 30 m²","10"],["Stehtische an der Bar","im Gastraum","8"],["Séparée","ca. 34 m²","20"],["Küche, Lager, WC, Eingang","ca. 80 m²","–"],["Summe Gastro innen","ca. 460 m²","ca. 150"],["Winterbereich (Wintergarten), außen vor dem Haus","ca. 66 m²","bis 40"]],[7.0,2.9,2.03],size=14,rh=0.44,total=(8,))
+sl=page_b("Raumkonzept","Flächen und Plätze: brutto im Achsmaß, netto nach Wandabzug","ANNAHME: 30 × 18 m, Außenwand 0,45 m, Innenwände 0,15 m, Wand zum Treppenhaus 0,30 m. Genaue Werte liefert der Architekt.")
+table(sl,0.7,1.95,11.93,[["Zone","Brutto (Achsmaß)","Netto nach Wandabzug","Plätze"],["Gastraum mit Tischen","279,8 m²","267,1 m²","ca. 80 + 24 (Fenster- und Stehtische)"],["Lounge in der Ecke","35,2 m²","29,0 m²","14"],["Bar und Backbar","29,6 m²","26,5 m²","10 Hocker"],["Séparée","34,0 m²","30,6 m²","20"],["Küche und Lager","45,2 m²","38,3 m²","–"],["WC, Garderobe, Lager","37,0 m²","27,4 m²","–"],["Summe Gastro innen","460,8 m²","419,0 m² (Wandabzug 9 %)","ca. 150"],["Treppenhaus und Aufzug (Wohnen, nicht Gastro)","79,2 m²","–","–"],["Winterbereich (Wintergarten, außen)","66 m²","ca. 63 m²","bis 40"]],[4.6,2.2,2.7,2.43],size=13,rh=0.44,total=(7,))
+tx(sl,0.7,6.4,11.9,0.25,"Gesamt je Geschoss: 460,8 m² Gastro + 79,2 m² Treppenhaus = 540 m² (30 × 18 m). Küche und Lager gelten als knapp für 150 Plätze und sind vom Gastro-Fachplaner zu prüfen.",size=10,color=GREY)
 # 7 Gestaltung
 sl=page_b("Gestaltung","Warm, dunkel, hochwertig: Olivgrün, Cognac, Eiche und Messing")
 mats=[("Olivgrün","Wände mit Vertäfelung"),("Cognac","Samtbänke"),("Bordeaux","Kissen, Akzentlampe"),("Eiche","Tische, Theke oben"),("Anthrazit","Theke, geriffelte Front"),("Messing","Lampen, Details"),("Creme","Pampas, Textilien"),("Schwarzstahl","Glaswand mit Raster")]
@@ -91,3 +92,16 @@ st=[("Jetzt","Name, Marke und Zielgruppe festlegen, Betreiber oder Küchenchef a
 for i,(a,b_) in enumerate(st):
     y=1.95+i*0.78; rect(sl,0.7,y,0.5,0.5,TERRA if i==5 else GREEN,shape=MSO_SHAPE.OVAL); tx(sl,0.7,y,0.5,0.5,str(i+1),size=15,color=WHITE,align=PP_ALIGN.CENTER,anchor=MSO_ANCHOR.MIDDLE,font=HF); tx(sl,1.5,y+0.07,2.4,0.4,a,size=17,color=GREEN,font=HF,bold=True); tx(sl,4.0,y+0.09,8.5,0.4,b_,size=15)
 d.prs.save(OUT); print("slides",d.n)
+import zipfile,re,shutil
+MAP={"3A3530":"1E2226","C08A5B":"1F5F6B","6E7B5E":"1F5F6B","B5654A":"4A5359","7A726A":"6B7378","EBE1D3":"EEF0F1","D8CCBC":"CBD0D3","F6F1E9":"FFFFFF","E7D9A8":"E1E5E7","D9A79A":"C5D1D6","CDB28F":"B2C0C7","7A5A3A":"3A444A","EFE6C8":"D6DADC","BFC5C2":"9CA5AA","CFE3EA":"CFE5EC","E4EAD8":"E8EBE6","F4F4F1":"F3F4F5"}
+tmp=OUT+".tmp"
+with zipfile.ZipFile(OUT) as zi, zipfile.ZipFile(tmp,"w",zipfile.ZIP_DEFLATED) as zo:
+    for it in zi.infolist():
+        data=zi.read(it.filename)
+        if it.filename.endswith(".xml"):
+            t=data.decode("utf8")
+            t=re.sub(r'(srgbClr val=")([0-9A-Fa-f]{6})',lambda m:m.group(1)+MAP.get(m.group(2).upper(),m.group(2)),t)
+            t=t.replace('typeface="Calibri"','typeface="Arial"').replace('typeface="Cambria"','typeface="Arial"')
+            data=t.encode("utf8")
+        zo.writestr(it,data)
+shutil.move(tmp,OUT)
