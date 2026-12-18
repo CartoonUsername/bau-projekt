@@ -16,7 +16,7 @@ def page_b(section,title,source=None):
     return sl
 VIS="Visualisierungen (KI-gestützt) zur Orientierung, Gestaltung und Details folgen mit der Planung."
 # 1 Titel
-sl=d.blank(CREAM); rect(sl,-1.5,-1.5,5.0,5.0,SAGE,shape=MSO_SHAPE.OVAL); rect(sl,3.2,5.6,3.4,3.4,BLUSH,shape=MSO_SHAPE.OVAL); img(sl,IM+"gastraum1.jpg",6.6,0.6,6.1,6.3)
+sl=d.blank(CREAM); rect(sl,-1.5,-1.5,5.0,5.0,SAGE,shape=MSO_SHAPE.OVAL); rect(sl,3.2,5.6,3.4,3.4,BLUSH,shape=MSO_SHAPE.OVAL); img(sl,IM+"eingang_abend.jpg",6.6,0.6,6.1,6.3)
 tx(sl,0.8,0.9,5,0.3,"NEUE MITTE WERLTE · BAUFELD 3",size=12,color=GOLD,bold=True)
 tx(sl,0.8,2.0,5.4,2.4,"Bar-Restaurant am Marktplatz",size=38,color=INK,font=HF,line=0.95)
 tx(sl,0.8,3.6,5.4,1.0,"Nutzungskonzept der Gastronomie im Erdgeschoss",size=18,color=GREY)
@@ -35,7 +35,7 @@ table(sl,0.7,1.95,11.93,[["Zielgruppe","Wann","Was sie suchen"],["Beschäftigte 
 # 4 Tag
 sl=page_b("Das Vorhaben","Ein Tag in der Gastro: vom Frühstück bis zur Bar")
 table(sl,0.7,1.95,7.4,[["Zeit","Angebot","Stimmung"],["10:00–14:00 (Sa, So)","Frühstück und Brunch, Kaffee","hell, entspannt, Familien"],["11:30–14:30 (Di–Fr)","Mittagstisch, Tagesgericht, Suppe","schnell, Tische für zwei und vier"],["14:30–17:00","Kaffee, Kuchen, Eis, kleine Karte","ruhig, Terrasse im Sommer"],["17:00–22:00","Abendessen, Wein, Bier","Kerzenlicht, Bankettbänke, Bar"],["ab 21:00 (Fr, Sa bis 01:00)","Bar, Cocktails, Musik leise","Theke, Lounge"]],[2.4,2.8,2.4],size=12,rh=0.7,align=["l","l","l"])
-img(sl,IM+"fruehstueck.jpg",8.4,1.95,4.23,3.5); tx(sl,8.4,5.5,4.2,0.3,"Frühstück und Brunch am Morgen (Visualisierung)",size=10,color=GREY)
+img(sl,IM+"terrasse_tag.jpg",8.4,1.95,4.23,3.5); tx(sl,8.4,5.5,4.2,0.3,"Terrasse am Marktplatz tagsüber (Visualisierung)",size=10,color=GREY)
 tx(sl,0.7,6.2,7.4,0.4,"Öffnungszeiten sind ein Vorschlag und werden mit dem Betreiber festgelegt.",size=11,color=GREY)
 # 5 Speisen
 sl=page_b("Das Vorhaben","Speisen und Getränke: regional, frisch und modern","Beispielangebot zur Orientierung, die Karte entsteht mit dem Küchenchef.")
@@ -43,29 +43,43 @@ cards=[("Frühstück und Brunch","Frühstücksteller · Eggs Benedict · Pancake
 for i,(a,b) in enumerate(cards):
     x=0.7+(i%2)*6.1; y=1.95+(i//2)*2.2; rect(sl,x,y,5.8,1.95,LIGHT,shape=MSO_SHAPE.ROUNDED_RECTANGLE); tx(sl,x+0.3,y+0.2,5.2,0.4,a,size=16,color=GREEN,font=HF); tx(sl,x+0.3,y+0.75,5.2,1.1,b,size=13)
 # 6 Raumkonzept
-sl=page_b("Raumkonzept","So ist das Erdgeschoss aufgeteilt: Gastraum, Lounge, Bar und Séparée","Schematische Skizze zur Orientierung, kein Bauplan. Treppenhaus und Aufzug zu den Wohnungen liegen am Westende und sind von der Gastro getrennt.")
-rect(sl,0.7,2.0,6.6,3.9,LIGHT,LINE); rect(sl,0.7,2.0,0.7,3.9,"BFC5C2"); tx(sl,0.7,2.0,0.7,3.9,"Treppe Aufzug (Wohnen)",size=8,align=PP_ALIGN.CENTER,anchor=MSO_ANCHOR.MIDDLE)
-rect(sl,1.5,2.1,4.3,1.9,"E7D9A8"); tx(sl,1.5,2.1,4.3,1.9,["Gastraum","ca. 80 Plätze"],size=13,align=PP_ALIGN.CENTER,anchor=MSO_ANCHOR.MIDDLE,space=0)
-rect(sl,5.9,2.1,1.3,1.9,"D9A79A"); tx(sl,5.9,2.1,1.3,1.9,["Lounge","14 Plätze"],size=11,align=PP_ALIGN.CENTER,anchor=MSO_ANCHOR.MIDDLE,space=0)
-rect(sl,1.5,4.1,1.5,1.7,"CDB28F"); tx(sl,1.5,4.1,1.5,1.7,["Séparée","20 Plätze"],size=11,align=PP_ALIGN.CENTER,anchor=MSO_ANCHOR.MIDDLE,space=0)
-rect(sl,3.1,4.1,1.7,1.7,"7A5A3A"); tx(sl,3.1,4.1,1.7,1.7,["Bar","10 Barhocker"],size=11,color=WHITE,align=PP_ALIGN.CENTER,anchor=MSO_ANCHOR.MIDDLE,space=0)
-rect(sl,4.9,4.1,2.3,1.7,"EFE6C8"); tx(sl,4.9,4.1,2.3,1.7,["Küche, Lager, WC","Eingang"],size=11,align=PP_ALIGN.CENTER,anchor=MSO_ANCHOR.MIDDLE,space=0)
-table(sl,7.7,2.0,4.93,[["Zone","Fläche","Plätze"],["Gastraum mit Tischen","ca. 280 m²","ca. 80"],["Lounge in der Ecke","ca. 35 m²","14"],["Fenstertische (2er)","im Gastraum","16"],["Bar und Backbar","ca. 30 m²","10"],["Stehtische an der Bar","im Gastraum","8"],["Séparée","ca. 34 m²","20"],["Küche, Lager, WC, Eingang","ca. 80 m²","–"],["Summe Gastro","ca. 460 m²","ca. 150"]],[2.6,1.4,1.0],size=12,rh=0.46,total=(8,))
+sl=page_b("Raumkonzept","So ist das Erdgeschoss aufgeteilt: Gastraum, Lounge, Bar und Séparée","Schematische Skizze zur Orientierung, kein Bauplan, Norden (Platzseite) oben. Treppenhaus und Aufzug zu den Wohnungen liegen am Westende, getrennt von der Gastro.")
+PX,PY,SC=0.7,1.95,0.253
+def R(x0,y0,x1,y1): return (PX+x0*SC,PY+y0*SC,(x1-x0)*SC,(y1-y0)*SC)
+def zone(x0,y0,x1,y1,col,lines_,fc=INK,size=15):
+    X,Y,W,H=R(x0,y0,x1,y1); rect(sl,X,Y,W,H,col,WHITE); tx(sl,X,Y,W,H,lines_,size=size,color=fc,align=PP_ALIGN.CENTER,anchor=MSO_ANCHOR.MIDDLE,space=0)
+zone(0,0,4.4,18,"BFC5C2",["Treppe","Aufzug","(Wohnen)"],size=11)
+zone(4.4,0,22,15.9,"E7D9A8",["Gastraum","ca. 280 m²","ca. 80 Plätze"],size=18)
+zone(22,0,30,4.4,"D9A79A",["Lounge","14 Plätze"])
+zone(22,4.4,30,8.1,"7A5A3A",["Bar","10 Hocker"],fc=WHITE)
+zone(22,8.1,30,12.35,"CDB28F",["Séparée","20 Plätze"])
+zone(22,12.35,30,18,"EFE6C8",["Küche","Lager"],size=14)
+zone(4.4,15.9,22,18,"EFE6C8",["WC · Garderobe · Lager"],size=12)
+X,Y,W,H=R(4.4,-0.9,22,-0.1)
+tx(sl,8.6,6.1,4.03,0.5,"Eingang und Terrasse (ca. 40 Plätze) liegen an der Nordseite zum Platz.",size=11,color=GREY)
+table(sl,8.6,1.95,4.03,[["Zone","Fläche","Plätze"],["Gastraum","ca. 280 m²","ca. 80"],["Lounge","ca. 35 m²","14"],["Fenstertische","im Gastraum","16"],["Bar, Backbar","ca. 30 m²","10"],["Stehtische","im Gastraum","8"],["Séparée","ca. 34 m²","20"],["Küche, WC, Lager","ca. 80 m²","–"],["Summe","ca. 460 m²","ca. 150"]],[1.75,1.3,0.98],size=11,rh=0.5,total=(8,))
+
 # 7 Gestaltung
 sl=page_b("Gestaltung","Warm, dunkel, hochwertig: Olivgrün, Cognac, Eiche und Messing")
 mats=[("Olivgrün","Wände mit Vertäfelung"),("Cognac","Samtbänke"),("Bordeaux","Kissen, Akzentlampe"),("Eiche","Tische, Theke oben"),("Anthrazit","Theke, geriffelte Front"),("Messing","Lampen, Details"),("Creme","Pampas, Textilien"),("Schwarzstahl","Glaswand mit Raster")]
 for i,(a,b) in enumerate(mats):
     x=0.7+(i%2)*3.1; y=1.95+(i//2)*0.8; tx(sl,x,y,2.9,0.3,a,size=15,color=GREEN,font=HF); tx(sl,x,y+0.32,2.9,0.4,b,size=11,color=GREY)
 tx(sl,0.7,5.25,6.1,1.4,["Licht: indirekte Voutenbeleuchtung an der Decke, Glaspendel mit Messing, Tischlichter mit Kerze.","Boden und Akustik: Betonoptik oder Mikrozement, Akustikdecke und Textilien gegen Lärm.","Details: Bogen-Spiegel, Pampasgras, Stahl-Glas-Trennwand zum Séparée."],size=11,color=INK,space=3)
-img(sl,IM+"bar.jpg",7.3,1.95,5.33,4.5); tx(sl,7.3,6.45,5.3,0.25,"Bar mit geriffelter Front und Backbar (Visualisierung)",size=9,color=GREY)
+img(sl,IM+"theke.jpg",7.1,1.95,5.53,4.0); tx(sl,7.1,6.0,5.5,0.25,"Theke mit geriffelter Front und Backbar (Visualisierung)",size=9,color=GREY)
 # 8 Bilder innen
-sl=page_b("Gestaltung","So kann es aussehen: Gastraum und Séparée",VIS)
-img(sl,IM+"gastraum1.jpg",0.7,1.95,5.9,3.6); img(sl,IM+"gastraum2_separee.jpg",6.75,1.95,5.88,3.6)
-tx(sl,0.7,5.65,5.9,0.6,"Gastraum am Abend: Bankettbänke, Glaswand, Bar im Hintergrund",size=12,color=GREY); tx(sl,6.75,5.65,5.9,0.6,"Séparée für Feiern mit 20 Plätzen, hinter Stahl und Glas",size=12,color=GREY)
+sl=page_b("Gestaltung","So kann es aussehen: Lounge und Séparée",VIS)
+img(sl,IM+"lounge.jpg",0.7,1.95,5.9,3.6); img(sl,IM+"separee_gedeckt.jpg",6.75,1.95,5.88,3.6)
+tx(sl,0.7,5.65,5.9,0.6,"Lounge in der Ecke am Fenster zum Platz, Bankettbänke aus Samt",size=12,color=GREY); tx(sl,6.75,5.65,5.9,0.6,"Séparée für Feiern mit 20 Plätzen, gedeckte Tafel",size=12,color=GREY)
 # 9 Terrasse
 sl=page_b("Gestaltung","Terrasse und Außenwirkung: die Gastro belebt den Platz",VIS)
-img(sl,IM+"terrasse_abend.jpg",0.7,1.95,6.0,3.4); img(sl,IM+"ecke_aussen.jpg",6.85,1.95,5.78,3.4)
+img(sl,IM+"terrasse_tag.jpg",0.7,1.95,6.0,3.4); img(sl,IM+"terrasse_abend.jpg",6.85,1.95,5.78,3.4)
 tx(sl,0.7,5.5,11.9,1.1,[{"t":"ca. 40 Plätze auf Holzdeck unter dunklem Stahl-Vordach, Heizstrahler und Windschutz verlängern die Saison."},{"t":"Die verglaste Fassade zeigt das Leben im Haus und zieht Gäste an. Die Wohnungen darüber haben eigene Eingänge und Balkone zur anderen Seite."}],size=13,space=6)
+# 9b Theke gross
+sl=page_b("Gestaltung","Die Bar: Theke mit zehn Hockern und beleuchteter Backbar",VIS)
+img(sl,IM+"theke.jpg",0.7,1.95,11.93,4.55)
+# 9c Haus am Platz
+sl=page_b("Gestaltung","Das Haus am Marktplatz: Gastro im Erdgeschoss, Wohnen darüber",VIS+" Dachform und Gebäudemaße sind Teil der Planung und der Abstimmung mit der Stadt.")
+img(sl,IM+"eingang_abend.jpg",0.7,1.95,7.4,4.55); img(sl,IM+"ecke_aussen.jpg",8.25,1.95,4.38,2.2); img(sl,IM+"terrasse_tag.jpg",8.25,4.3,4.38,2.2)
 # 10 Einbettung
 sl=page_b("Betrieb im Haus","Gastro unter Wohnungen: so sorgen wir für Ruhe und Ordnung","Alle Punkte werden in der Planung mit Fachplanern und mit der Stadt abgestimmt (NOCH OFFEN).")
 cards=[("Eigene Zugänge","Treppenhaus und Aufzug zu den Wohnungen liegen am Westende, getrennt von der Gastro."),("Schallschutz","Schalldämmte Decke, leise Technik, Musik nur leise, Nutzungszeiten der Terrasse mit der Stadt klären."),("Küchenabluft","Abluft der Küche über Dach, weg von den Wohnungen."),("Stellplätze","Bedarf nach der Satzung der Stadt. Vorschlag: wasserdurchlässiger Belag, Mitnutzung der öffentlichen Parkfläche oder Ablöse.")]
