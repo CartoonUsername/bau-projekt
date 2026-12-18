@@ -45,23 +45,12 @@ Dagegen/offen: Seite 13 fehlt; Baufeldnummern stehen in den heruntergeladenen Un
 
 ## Nachtrag Dezember 2026: BP 123 Abschrift und 1. Änderung (Entwurf, Stand 25.09.2026)
 
-Quelle: E-Mail der Stadt Werte (Fachbereich Planen, Bauen, Wohnen) mit Anlagen; der Stadtrat entscheidet im Dezember über die 1. Änderung, sie ist NOCH NICHT rechtskräftig.
+Quelle: E-Mail der Stadt Werlte (Fachbereich Planen, Bauen, Wohnen) mit Anlagen. Der Stadtrat entscheidet im Dezember über die 1. Änderung; sie ist NOCH NICHT rechtskräftig.
 
-Vergleich (aus der Planzeichnung abgelesen, nicht vermessen, Maßstab 1:1000 über Maßstabsleiste):
+KORREKTUR: Eine erste Lesart (größeres Baufenster, TH 6,50 m, H 12,00 m, II zwingend) bezog sich auf das Gebiet nördlich der Planstraße (Parkplatz/Schulgelände), nicht auf Baufeld 3. Baufeld 3 ist MI 3, Flurstück 59/1, und liegt südlich der Planstraße außerhalb des Änderungsbereichs (nach Lesart des Plans, bei der Stadt bestätigen). Für MI 3 gelten weiter die Festsetzungen des rechtskräftigen BP 123:
 
-| | BP 123 rechtskräftig (MI 3, Flurstück 59/1) | 1. Änderung Entwurf |
-|---|---|---|
-| Vollgeschosse | II–III | II zwingend |
-| GRZ | 0,6 | 0,6 |
-| Traufhöhe TH | 9,80 m | 6,50 m |
-| Gebäudehöhe H | 15,00 m | 12,00 m |
-| Bauweise | o | o |
-| Sockelhöhe SH | 0,30 m | 0,30 m |
-| Dach | Hauptdach ≥ 38°, Flachdach nur Verbindungsbauten, Wintergärten und untergeordnete Teile bis 70 m² | unverändert |
-| Baufenster | ca. 28 × 16 m (ca. 440 m²), 3 m Abstand N/O/S, 10 m West | ANNAHME: deutlich größer, ca. 52 × 21 m (ca. 1.100 m²) inkl. des weißen Bereichs links von der 20-m-Fläche; Zuordnung unklar, bei der Stadt bestätigen lassen |
-| Parkplatz | – | öffentliche Parkfläche (P) nördlich angrenzend |
+- GRZ 0,6, II–III Vollgeschosse, TH 9,80 m, H 15,00 m, SH 0,30 m, offene Bauweise
+- Hauptdach ≥ 38°, Flachdach nur für Verbindungsbauten, Wintergärten und untergeordnete Teile bis 70 m²
+- Baufenster ca. 28 × 16 m (ca. 440 m², abgegriffen, nicht vermessen), 10 m zur Westseite, 3 m N/O/S
 
-Folgen für das Projekt (zu klären, keine Aussage zur Zulässigkeit):
-- Traufhöhe 6,50 m und H 12,00 m bei zwingend II Vollgeschossen: das Holz-Staffelgeschoss (3. Geschoss) und ein Flachdach passen so nicht ohne Abstimmung; Dachform ist ein Abstimmungspunkt.
-- Ein größeres Baufenster würde die Baugrenzen-Befreiung (540 m² Grundfläche) entbehrlich machen.
-- Maße der Planzeichnung unbedingt bei der Stadt (Frau Jansen, Fachbereich Planen, Bauen, Wohnen) bestätigen lassen.
+Die Skizze (plan_8WE/skizze) verwendet diese Werte.

@@ -35,28 +35,26 @@ tx(sl,0.7,3.9,4.2,0.9,"Lageplan, Grundrisse und Ansichten (schematisch)",size=16
 tx(sl,0.7,5.0,4.2,0.9,"Anlage zur Interessenbekundung für den Erwerb eines Grundstücks zum Bau eines Wohn- und Geschäftshauses",size=11,color="B8B8B2")
 tx(sl,0.7,6.2,4.3,0.9,["Interessent: Baschar, Jaber","Partner: Baschar, Bessam / Baschar, Daniel","Stand Dezember 2026"],size=10,color="B8B8B2",space=2)
 # 2 Lageplan
-sl=page_b("Lageplan","Lageplan: Baukörper im Baufenster der 1. Änderung des B-Plans Nr. 123","Schematisch, nicht maßstäblich genau. Baufenster (ca. 52 × 21 m) aus dem Entwurf der 1. Änderung abgegriffen, nicht vermessen, ANNAHME. Lage von Eingängen, Stellplätzen und Platzseite bei der Stadt zu klären.")
-S=0.14; X0,Y0=1.4,2.5   # m -> in ; Baufenster oben links
+sl=page_b("Lageplan","Lageplan: Baukörper auf Flurstück 59/1 (MI 3), Bebauungsplan Nr. 123","Schematisch, nicht maßstäblich genau. Flurstück ca. 42 × 23 m und Baufenster ca. 28 × 16 m aus dem Plan abgegriffen, nicht vermessen, ANNAHME. Der Baukörper überschreitet die Baugrenze und braucht eine Abstimmung mit der Stadt.")
+S=0.17; X0,Y0=1.0,2.45
 def P(x,y,w,h,fill,line=None,lw=0.75): return box(sl,X0+x*S,Y0+y*S,w*S,h*S,fill,line,lw)
-P(-5,-3.2,62,3.2,"E8EBE6"); lab(sl,X0-5*S,Y0-3.2*S,62*S,3.2*S,"3 m nicht überbaubare Fläche · dahinter öffentliche Parkfläche (P)",size=10,color=MID)
-P(-5,21,62,3.0,"E8EBE6"); lab(sl,X0-5*S,Y0+21*S,62*S,3*S,"3 m nicht überbaubar · Straßenverkehrsfläche (Planstraße, ca. 16 m)",size=10,color=MID)
-bf=P(0,0,52,21,"FFFFFF",ACC,1.25); 
-hline(sl,X0,Y0,X0+52*S,Y0,ACC,1.25,True)
-P(11,1.5,30,18,"3A444A","1E2226",1.0); lab(sl,X0+11*S,Y0+1.5*S,30*S,18*S,["Baukörper 30 × 18 m","Gastro EG · Wohnen OG","540 m²"],size=13,color=WHITE)
-P(5,5,6,11,"CFE5EC","5B8EA3",1.0); lab(sl,X0+5*S,Y0+5*S,6*S,11*S,["Winter-","bereich"],size=9)
-P(41.5,1.5,9.5,18,"E1E5E7"); lab(sl,X0+41.5*S,Y0+1.5*S,9.5*S,18*S,["ca. 8","Stell-","plätze","(Vorschlag)"],size=9)
-P(0,3,4,15,"E8EBE6"); lab(sl,X0,Y0+3*S,4*S,15*S,["Grün"],size=9,color=MID)
-tx(sl,X0+52*S+0.05,Y0+8*S,0.8,0.5,["Kirch-","straße","(Ost)"],size=9,color=MID,space=0)
-# Nordpfeil + Maßstab
-hline(sl,12.3,2.2,12.3,1.8,DK,1.5); tx(sl,12.2,1.45,0.3,0.3,"N",size=14,bold=True)
-hline(sl,X0,6.15,X0+10*S,6.15,DK,2); tx(sl,X0,6.2,1.2,0.25,"10 m",size=9,color=GREY)
-# Kennzahlen
-for i,(a,b) in enumerate([("540 m²","Grundfläche Baukörper (30 × 18 m)"),("ca. 0,56","GRZ bei ca. 960 m² Grundstück (ANNAHME), zulässig 0,6"),("ca. 8","Stellplätze auf dem Grundstück, Rest über die öffentliche Parkfläche (Vorschlag)")]):
-    kpi(sl,9.7,2.3+i*1.3,2.95,a,b,GREEN)
+P(-1,-2.2,44.3,2.2,"F2C94C"); lab(sl,X0-S,Y0-2.2*S,44.3*S,2.2*S,"Planstraße (Nord)",size=10)
+P(0,0,42.3,22.7,"FFFFFF","6B7378",1.0)
+P(0,0,42.3,3,"E6D9B8"); P(37.7,0,4.6,22.7,"E6D9B8"); P(0,18.9,42.3,3.8,"E6D9B8")
+P(0,0,10,22.7,"E6D9B8"); lab(sl,X0,Y0+9*S,10*S,4*S,["10 m","Baumreihe"],size=9,color=MID)
+P(8.85,2.4,30,18,"3A444A","1E2226",1.0); lab(sl,X0+8.85*S,Y0+2.4*S,30*S,18*S,["Baukörper 30 × 18 m = 540 m²","Gastro EG · Wohnen OG"],size=12,color=WHITE)
+P(10,3,27.7,15.9,None,"7FD6E3",2.25)
+tx(sl,X0+10.5*S,Y0+3.2*S,3.0,0.2,"Baufenster ca. 28 × 16 m = 440 m²",size=9,color="FFFFFF")
+P(2,6,6,11,"CFE5EC","5B8EA3",1.0); lab(sl,X0+2*S,Y0+6*S,6*S,11*S,["Winter-","bereich"],size=8)
+tx(sl,X0,Y0+22.7*S+0.05,3.5,0.2,"Marktstraße (West)",size=9,color=GREY)
+hline(sl,12.35,2.1,12.35,1.7,DK,1.5); tx(sl,12.25,1.35,0.3,0.3,"N",size=14,bold=True)
+hline(sl,X0+20*S,6.4,X0+30*S,6.4,DK,2); tx(sl,X0+20*S,6.43,1.2,0.2,"10 m",size=9,color=GREY)
+for i_,(a,b) in enumerate([("540 m²","Baukörper (30 × 18 m), das Baufenster hat ca. 440 m²"),("ca. 0,56","GRZ bei ca. 960 m² Grundstück (ANNAHME), zulässig 0,6"),("II–III","Vollgeschosse, TH 9,80 m, H 15,00 m, offene Bauweise")]):
+    kpi(sl,9.4,2.3+i_*1.3,3.2,a,b,GREEN)
 # 3 Lage im B-Plan
-sl=page_b("Lageplan","Lage im Bebauungsplan: Entwurf der 1. Änderung, Stand 25.09.2026","Quelle: Stadt Werlte, B-Plan Nr. 123 „Ehemalige Grundschule“, 1. Änderung (Entwurf, noch nicht rechtskräftig). Der Stadtrat entscheidet im Dezember.")
-img(sl,"/home/user/bau-projekt/praesentation/werlte_master/quellen_stadt/amtliche_unterlagen_sgwerlte/Ausschnitt_BP123_1Aend_Entwurf.png",0.7,1.95,6.2,4.6)
-table(sl,7.2,1.95,5.43,[["Festsetzung (Entwurf)","Wert"],["Mischgebiet MI","GRZ 0,6"],["Vollgeschosse","II (zwingend)"],["Traufhöhe TH","6,50 m"],["Gebäudehöhe H","12,00 m"],["Sockelhöhe SH","0,30 m"],["Bauweise","offen"],["Dach","Hauptdach ≥ 38°, Wintergärten bis 70 m² ausgenommen"]],[2.6,2.83],size=12,rh=0.5,align=["l","l"])
+sl=page_b("Lageplan","Lage im Bebauungsplan: Mischgebiet MI 3, Flurstück 59/1","Quelle: Stadt Werlte, B-Plan Nr. 123 „Ehemalige Grundschule“, rechtskräftig seit 14.04.2023. Der Entwurf der 1. Änderung (Stand 25.09.2026) betrifft nach unserer Lesart das Gebiet nördlich der Planstraße, nicht MI 3 (bei der Stadt bestätigen).")
+img(sl,"/home/user/bau-projekt/praesentation/werlte_master/quellen_stadt/amtliche_unterlagen_sgwerlte/Ausschnitt_MI3_Flurstueck_59-1_BPlan123_2023-01.png",0.7,1.95,6.2,4.6)
+table(sl,7.2,1.95,5.43,[["Festsetzung MI 3","Wert"],["Grundflächenzahl GRZ","0,6"],["Vollgeschosse","II–III"],["Traufhöhe TH","9,80 m"],["Gebäudehöhe H","15,00 m"],["Sockelhöhe SH","0,30 m"],["Bauweise","offen"],["Dach","Hauptdach ≥ 38°, Wintergärten bis 70 m² ausgenommen"]],[2.6,2.83],size=12,rh=0.5,align=["l","l"])
 # 4 Grundriss EG
 def plan_slide(title,src,zones,items,ext=None):
     sl=page_b("Grundriss",title,src)
@@ -86,9 +84,9 @@ cols=["E1E5E7","D6DADC"]
 for i in range(5):
     x=4.4+i*5.12; box(sl,X0+x*SC,Y0,5.12*SC,18*SC,cols[i%2],"FFFFFF"); lab(sl,X0+x*SC,Y0,5.12*SC,18*SC,[f"Wohnung {i+1}","ca. 83 m²","2–3 Zimmer"],size=13)
 tx(sl,X0,Y0+18*SC+0.1,9.2,0.5,"Je Wohnung ca. 5,1 × 18 m (Achsmaß), Zimmer nach Norden (Platzseite) und Süden.",size=11,color=GREY)
-tx(sl,8.6,2.2,4.0,3.5,[{"t":"1. OG","bold":True,"size":14,"color":ACC},"5 Wohnungen","Summe Wohnfläche ca. 415 m²","Zwei Vollgeschosse (EG, OG) = Traufhöhe 6,50 m"],size=12,space=6)
+tx(sl,8.6,2.2,4.0,3.5,[{"t":"1. OG","bold":True,"size":14,"color":ACC},"5 Wohnungen","Summe Wohnfläche ca. 415 m²","Zwei Geschosse, Traufhöhe 6,50 m (zulässig bis 9,80 m)"],size=12,space=6)
 # 6 Staffel
-sl=page_b("Grundriss","Staffelgeschoss in Holz: drei große Wohnungen mit Dachterrasse","Schematisch, Norden oben. Rücksprung 0,8 m, Maße ANNAHME. Das Staffelgeschoss ist ein drittes Geschoss und im Entwurf der 1. Änderung (II zwingend, TH 6,50 m) mit der Stadt abzustimmen.")
+sl=page_b("Grundriss","Staffelgeschoss in Holz: drei große Wohnungen mit Dachterrasse","Schematisch, Norden oben. Rücksprung 0,8 m, Maße ANNAHME. Als drittes Vollgeschoss im Rahmen von II–III.")
 box(sl,X0,Y0,30*SC,18*SC,"EEF0F1","1E2226",1.0)
 box(sl,X0+0.8*SC,Y0+0.8*SC,28.4*SC,16.4*SC,"FFFFFF","6B7378")
 box(sl,X0+0.8*SC,Y0+0.8*SC,4.4*SC,16.4*SC,"9CA5AA","FFFFFF"); lab(sl,X0+0.8*SC,Y0+0.8*SC,4.4*SC,16.4*SC,["Treppe","Aufzug"],size=11)
@@ -96,10 +94,10 @@ w=(28.4-4.4)/3
 for i in range(3):
     x=0.8+4.4+i*w; box(sl,X0+x*SC,Y0+0.8*SC,w*SC,16.4*SC,["E1E5E7","D6DADC","E1E5E7"][i],"FFFFFF"); lab(sl,X0+x*SC,Y0+0.8*SC,w*SC,16.4*SC,[f"Wohnung {i+6}","ca. 103 m²","3–4 Zimmer"],size=13)
 tx(sl,X0,Y0+18*SC+0.1,9.2,0.5,"Dachterrasse umlaufend (äußerer Streifen, ca. 72 m²), Holzbauweise mit Klinker im Sockel.",size=11,color=GREY)
-tx(sl,8.6,2.2,4.0,3.5,[{"t":"Staffelgeschoss","bold":True,"size":14,"color":ACC},"3 Wohnungen","Summe ca. 310 m²","Gesamthöhe ca. 9,90 m (ANNAHME), Entwurf: H 12,00 m"],size=12,space=6)
+tx(sl,8.6,2.2,4.0,3.5,[{"t":"Staffelgeschoss","bold":True,"size":14,"color":ACC},"3 Wohnungen","Summe ca. 310 m²","Gesamthöhe ca. 9,90 m (ANNAHME), zulässig H 15,00 m"],size=12,space=6)
 # 7 Ansicht Nord
-sl=page_b("Ansichten","Ansicht Nord (Platzseite): verglaste Gastro, Klinker, Holz-Staffel","Schematisch, nicht maßstäblich genau. Höhenlinien aus dem Entwurf der 1. Änderung (Traufhöhe 6,50 m, Gebäudehöhe 12,00 m). Dachform und Höhen mit der Stadt abzustimmen.")
-s=0.3; XA=0.9; G=6.3
+sl=page_b("Ansichten","Ansicht Nord (Platzseite): verglaste Gastro, Klinker, Holz-Staffel","Schematisch, nicht maßstäblich genau. Höhenlinien nach B-Plan MI 3 (Traufhöhe 9,80 m, Gebäudehöhe 15,00 m). Dachform mit der Stadt abzustimmen.")
+s=0.28; XA=0.9; G=6.25
 def E(x,y,w,h,fill,line=None,lw=0.5): return box(sl,XA+x*s,G-(y+h)*s,w*s,h*s,fill,line,lw)
 E(0,0,30,3.5,"CFE5EC","1E2226",0.75)
 for k in range(13): hline(sl,XA+k*2.5*s,G-3.5*s,XA+k*2.5*s,G,"1E2226",0.75)
@@ -110,12 +108,12 @@ for k in range(9): E(2+k*3.0,7.3,1.9,1.8,"CFE5EC","1E2226")
 E(-0.3,9.9,30.6,0.25,"3A444A")
 E(2,3.5,26,0.15,"3A444A")
 hline(sl,XA-0.4,G,XA+30*s+0.4,G,DK,1.5)
-for yy,t in [(6.5,"TH 6,50 m (Entwurf)"),(12.0,"H 12,00 m (Entwurf)")]:
+for yy,t in [(9.8,"TH 9,80 m"),(15.0,"H 15,00 m")]:
     hline(sl,XA-0.4,G-yy*s,XA+30*s+0.4,G-yy*s,ACC,1.0,True); tx(sl,XA+30*s+0.5,G-yy*s-0.1,1.8,0.25,t,size=9,color=ACC)
 tx(sl,XA+30*s+0.5,G-9.9*s-0.1,1.8,0.25,"ca. 9,90 m",size=9,color=GREY)
 tx(sl,XA,G+0.1,9,0.3,"Erdgeschoss 3,50 m, Obergeschoss 3,00 m, Staffelgeschoss 3,40 m · Flachdach · ANNAHME",size=10,color=GREY)
 # 8 Ansicht West
-sl=page_b("Ansichten","Ansicht West: Wohneingang am Treppenhaus, Winterbereich davor","Schematisch, nicht maßstäblich genau. Höhenlinien aus dem Entwurf der 1. Änderung. Maße ANNAHME.")
+sl=page_b("Ansichten","Ansicht West: Wohneingang am Treppenhaus, Winterbereich davor","Schematisch, nicht maßstäblich genau. Höhenlinien nach B-Plan MI 3. Maße ANNAHME.")
 XA=1.2
 E(0,0,18,3.5,"CFE5EC","1E2226",0.75); E(0,3.5,18,3.0,"7B4A3F","1E2226")
 for k in range(6): E(1+k*2.9,4.3,1.4,1.7,"CFE5EC","1E2226")
@@ -125,7 +123,7 @@ E(-0.3,9.9,18.6,0.25,"3A444A")
 E(1,0,2.6,2.4,"1E2226"); 
 E(5.5,0,11,3.0,"E8F2F5","5B8EA3",1.0); E(5.3,3.0,11.4,0.2,"3A444A")
 hline(sl,XA-0.4,G,XA+18*s+0.4,G,DK,1.5)
-for yy,t in [(6.5,"TH 6,50 m (Entwurf)"),(12.0,"H 12,00 m (Entwurf)")]:
+for yy,t in [(9.8,"TH 9,80 m"),(15.0,"H 15,00 m")]:
     hline(sl,XA-0.4,G-yy*s,XA+18*s+0.4,G-yy*s,ACC,1.0,True); tx(sl,XA+18*s+0.5,G-yy*s-0.1,1.8,0.25,t,size=9,color=ACC)
 tx(sl,XA+0.2,G+0.1,3.5,0.3,"Eingang Wohnen",size=10,color=GREY); tx(sl,XA+5.5*s,G+0.1,3.5,0.3,"Winterbereich ca. 6 × 11 m",size=10,color=GREY)
 tx(sl,9.0,2.3,3.6,3.0,[{"t":"Zugänge","bold":True,"size":14,"color":ACC},"Wohnen: eigener Eingang am Westende mit Treppenhaus und Aufzug, getrennt von der Gastro.","Gastro: Eingang auf der Platzseite im Norden."],size=12,space=6)
@@ -135,8 +133,8 @@ img(sl,IM+"eingang_abend.jpg",0.7,1.95,11.93,4.55)
 sl=page_b("Visualisierung","Außenbereich und Winterbereich bei Tag",VIS)
 img(sl,IM+"terrasse_tag.jpg",0.7,1.95,5.9,4.45); img(sl,IM+"ecke_aussen.jpg",6.73,1.95,5.9,4.45)
 # 11 Abstimmung
-sl=page_b("Abstimmungsbedarf","Wo das Vorhaben vom Entwurf der 1. Änderung abweicht und was wir mit der Stadt klären möchten","Keine Aussage zur Zulässigkeit. Grundlage: BP 123 (rechtskräftig seit 14.04.2023) und Entwurf der 1. Änderung (Stand 25.09.2026, Ratsbeschluss im Dezember).")
-table(sl,0.7,1.95,11.93,[["Punkt","Entwurf 1. Änderung","Vorhaben (Skizze)","Frage an die Stadt"],["Geschosse","II zwingend","EG, OG und Staffelgeschoss","Staffelgeschoss als drittes Geschoss möglich?"],["Höhen","TH 6,50 m, H 12,00 m","Hauptkörper 6,50 m, gesamt ca. 9,90 m","Staffel über der Traufe im Rahmen von H 12 m?"],["Dachform","Hauptdach ≥ 38°","Flachdach","Befreiung für Flachdach mit Staffel?"],["Winterbereich","Wintergärten bis 70 m² ausgenommen","ca. 66 m², verglast","Passt der Winterbereich in dieser Größe?"],["Baufenster","ca. 52 × 21 m (abgegriffen)","Baukörper 30 × 18 m","Maße und Zuordnung Baufeld 3 bestätigen"],["Stellplätze","P nördlich angrenzend","ca. 8 auf dem Grundstück","Mitnutzung der öffentlichen Parkfläche?"],["Fassade","Klinker, Holz/Metall bis 1/2","Klinker, Holz-Staffel, Glas im EG","Anteil Glas im EG zulässig?"]],[1.8,3.0,3.4,3.73],size=11,rh=0.55,align=["l","l","l","l"])
+sl=page_b("Abstimmungsbedarf","Wo das Vorhaben vom Bebauungsplan abweicht und was wir mit der Stadt klären möchten","Keine Aussage zur Zulässigkeit. Grundlage: B-Plan Nr. 123, MI 3 (rechtskräftig seit 14.04.2023). Der Entwurf der 1. Änderung wird nach unserer Lesart für MI 3 nicht angewendet (bestätigen lassen).")
+table(sl,0.7,1.95,11.93,[["Punkt","B-Plan MI 3","Vorhaben (Skizze)","Frage an die Stadt"],["Baugrenze","Baufenster ca. 28 × 16 m (440 m²)","Baukörper 30 × 18 m (540 m²)","Befreiung oder Anpassung der Baugrenze?"],["Dachform","Hauptdach ≥ 38°","Flachdach mit Staffelgeschoss","Befreiung für Flachdach?"],["Geschosse und Höhe","II–III, TH 9,80 m, H 15,00 m","EG, OG, Staffel, ca. 9,90 m","Staffel als drittes Vollgeschoss in Ordnung?"],["Winterbereich","Wintergärten bis 70 m² von der Dachneigung ausgenommen","ca. 66 m² im 10-m-Streifen vor der Baugrenze","Lage außerhalb der Baugrenze zulässig?"],["Stellplätze","Satzung der Stadt, GRZ II bis 0,8","wenige auf dem Grundstück","Mitnutzung der öffentlichen Parkfläche oder Ablöse?"],["Fassade","Klinker, Holz/Metall bis 1/2","Klinker, Holz-Staffel, Glas im EG","Glasanteil im EG in Ordnung?"],["1. Änderung","Entwurf, Ratsbeschluss im Dezember","MI 3 nach unserer Lesart nicht betroffen","Bitte bestätigen"]],[1.8,3.2,3.2,3.73],size=11,rh=0.55,align=["l","l","l","l"])
 d.prs.save(OUT); print("slides",d.n)
 MAP={"3A3530":"1E2226","C08A5B":"1F5F6B","6E7B5E":"1F5F6B","B5654A":"4A5359","7A726A":"6B7378","EBE1D3":"EEF0F1","D8CCBC":"CBD0D3","F6F1E9":"FFFFFF"}
 tmp=OUT+".tmp"
