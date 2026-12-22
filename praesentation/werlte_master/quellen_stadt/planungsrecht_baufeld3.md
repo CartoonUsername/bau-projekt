@@ -54,3 +54,6 @@ KORREKTUR: Eine erste Lesart (größeres Baufenster, TH 6,50 m, H 12,00 m, II zw
 - Baufenster ca. 28 × 16 m (ca. 440 m², abgegriffen, nicht vermessen), 10 m zur Westseite, 3 m N/O/S
 
 Die Skizze (plan_8WE/skizze) verwendet diese Werte.
+
+## Bestätigung Stadt Werlte (Frau Jansen, 21.12.2026)
+Die 1. Änderung des B-Plans Nr. 123 betrifft **nicht** das Baufeld 3 (MI 3); es gilt die rechtskräftige Fassung (2023). Rückmeldung zur Interessenbekundung: Anfang 2027. (Cc: Dieter Cloppenburg.)
